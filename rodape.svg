@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 130" font-family="Consolas,Menlo,monospace" text-anchor="middle">
+<rect width="900" height="130" fill="#070b0f"/>
+<path d="M14 40V14H44M856 14H886V40M886 90V116H856M44 116H14V90" fill="none" stroke="#00ff9c" stroke-width="3"/>
+<text x="450" y="52" fill="#e8fff5" font-size="24" font-weight="bold" letter-spacing="3">PRONTO PARA A PRÓXIMA MISSÃO?</text>
+<text x="450" y="82" fill="#00ff9c" font-size="16" letter-spacing="3">VAMOS CONSTRUIR JUNTOS</text>
+<text x="450" y="108" fill="#ff3b30" font-size="12" letter-spacing="5">// FIM DA TRANSMISSÃO<tspan>_<animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+</svg>
