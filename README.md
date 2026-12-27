@@ -1,46 +1,85 @@
-<img src="https://user-images.githubusercontent.com/67978032/171757505-6a2bf896-affd-415b-b060-bed1cdf1ce8f.png"/>
+<p align="center">
+  <img width="100%" alt="Luan Ferreira, desenvolvedor full stack" src="./banner.svg" />
+</p>
+
+## 🎖️ Ficha do operador
+
+**Desenvolvedor Full Stack com mais de 3 anos de experiência** em aplicações web e mobile, com foco em performance, escalabilidade e experiência do usuário. Transformo desafios complexos em soluções digitais eficientes, com código limpo e robusto.
+
+- ⚡ Otimizo a performance de sistemas, reduzindo o tempo de carregamento
+- 🎨 Crio interfaces responsivas e acessíveis com Angular, React, React Native e TypeScript
+- 🧱 Aplico Clean Code, SOLID e Design Patterns para garantir estabilidade e qualidade
+- 🔗 Integro APIs e serviços externos em plataformas críticas, especialmente no setor educacional
+- 🎓 Formado em Análise e Desenvolvimento de Sistemas e cursando Engenharia de Software na Estácio de Sá
+
+## ⚔️ Arsenal
+
+![Front-end](./frontend.svg)
+
+![HTML5](https://img.shields.io/badge/HTML5-0d1117?style=for-the-badge&logo=html5&logoColor=00ff9c)
+![CSS](https://img.shields.io/badge/CSS-0d1117?style=for-the-badge&logo=css&logoColor=00ff9c)
+![JavaScript](https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=00ff9c)
+![TypeScript](https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=00ff9c)
+![Angular](https://img.shields.io/badge/Angular-0d1117?style=for-the-badge&logo=angular&logoColor=00ff9c)
+![React](https://img.shields.io/badge/React-0d1117?style=for-the-badge&logo=react&logoColor=00ff9c)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0d1117?style=for-the-badge&logo=tailwindcss&logoColor=00ff9c)
+
+**Mobile**
+
+![React Native](https://img.shields.io/badge/React_Native-0d1117?style=for-the-badge&logo=react&logoColor=00ff9c)
+![Ionic](https://img.shields.io/badge/Ionic-0d1117?style=for-the-badge&logo=ionic&logoColor=00ff9c)
+
+**Back-end e banco de dados**
+
+![Node.js](https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=00ff9c)
+![C#](https://img.shields.io/badge/C%23-0d1117?style=for-the-badge)
+![.NET](https://img.shields.io/badge/.NET-0d1117?style=for-the-badge&logo=dotnet&logoColor=00ff9c)
+![SQL](https://img.shields.io/badge/SQL-0d1117?style=for-the-badge)
+![MySQL](https://img.shields.io/badge/MySQL-0d1117?style=for-the-badge&logo=mysql&logoColor=00ff9c)
+![Supabase](https://img.shields.io/badge/Supabase-0d1117?style=for-the-badge&logo=supabase&logoColor=00ff9c)
+
+**Ferramentas**
+
+![Git](https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=00ff9c)
+![Azure DevOps](https://img.shields.io/badge/Azure_DevOps-0d1117?style=for-the-badge)
+![Figma](https://img.shields.io/badge/Figma-0d1117?style=for-the-badge&logo=figma&logoColor=00ff9c)
+![Markdown](https://img.shields.io/badge/Markdown-0d1117?style=for-the-badge&logo=markdown&logoColor=00ff9c)
+
+## 🤖 Suporte tático: IA
 
 
+Uso IA como apoio no desenvolvimento, sempre revisando e testando o que é gerado:
 
-Sou Estudante de Engenharia de software na instituição de ensino Estácio de Sá, sou desenvolvedor fullstack e procuro me superar a cada dia.
+- 💡 Apoio na escrita, refatoração e revisão de código
+- 🧪 Criação de testes e documentação
+- 🔎 Investigação de bugs e aprendizado de novas tecnologias
+
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-0d1117?style=for-the-badge&logo=githubcopilot&logoColor=00ff9c)
+![Claude](https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=claude&logoColor=00ff9c)
+![ChatGPT](https://img.shields.io/badge/ChatGPT-0d1117?style=for-the-badge)
 
 
-## Tecnologias que estou usando atualmente
+## 🎯 Em treinamento
 
-<div>
-  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E"/>
-  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white"/>
-  <img src="https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white"/>
-  <img src="https://img.shields.io/badge/markdown-%23000000.svg?style=for-the-badge&logo=markdown&logoColor=white"/>
-  <img src="https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white"/>
-  <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white"/>
-  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Ionic-%233880FF.svg?style=for-the-badge&logo=Ionic&logoColor=white"/>
-  <img src="https://img.shields.io/badge/react_native-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB"/>
-  <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white"/>
-  <img src="https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white"/>
-  <img src="https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white"/>
-</div>  
+![Prisma](https://img.shields.io/badge/Prisma-0d1117?style=for-the-badge&logo=prisma&logoColor=00ff9c)
+![MongoDB](https://img.shields.io/badge/MongoDB-0d1117?style=for-the-badge&logo=mongodb&logoColor=00ff9c)
+![Vue.js](https://img.shields.io/badge/Vue.js-0d1117?style=for-the-badge&logo=vuedotjs&logoColor=00ff9c)
 
-  
-## Tecnologias que estou estudando atualmente
+<!-- Preencha e remova as marcas de comentário quando quiser mostrar seus projetos
+## 🗺️ Missões em destaque
 
-<div>
-  <img src="https://img.shields.io/badge/Prisma-3982CE?style=for-the-badge&logo=Prisma&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white"/>
-  <img src="https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D"/>
-  <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white"/>
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [Nome](https://github.com/luanferreirab/REPOSITORIO) | Descrição em uma frase | Angular, Node.js |
+| [Nome](https://github.com/luanferreirab/REPOSITORIO) | Descrição em uma frase | React Native, Supabase |
+-->
 
-</div>  
+## 📡 Canal de comunicação
 
-## Entre em contato
+Estou aberto a oportunidades em desenvolvimento de software de alta performance e impacto real.
 
-<div> 
-  <a href="https://www.instagram.com/euluanf/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "luancrvg0@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/luan-ferreira-5b6436235/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  <a href="https://www.facebook.com/profile.php?id=100007398462199" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white"></a> 
-</div>
+<!-- Troque SEU_USUARIO e SEU_EMAIL pelos seus dados -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge)](https://www.linkedin.com/in/SEU_USUARIO)
+[![Gmail](https://img.shields.io/badge/Gmail-0d1117?style=for-the-badge&logo=gmail&logoColor=00ff9c)](mailto:SEU_EMAIL@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=00ff9c)](https://www.instagram.com/SEU_USUARIO)
+[![Facebook](https://img.shields.io/badge/Facebook-0d1117?style=for-the-badge&logo=facebook&logoColor=00ff9c)](https://www.facebook.com/SEU_USUARIO)
